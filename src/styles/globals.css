@@ -1,0 +1,843 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+/* Walbaum Display font - Add your web font URL here or use local font files */
+/* Example: @import url('https://use.typekit.net/your-kit-id.css'); */
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 18px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Marcellus', 'Georgia', 'Times New Roman', serif;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: 2.5rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+    }
+
+    h4 {
+      font-size: 1.25rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+    }
+
+    p {
+      font-size: 1.125rem;
+      font-weight: var(--font-weight-normal);
+      line-height: 1.6;
+    }
+
+    label {
+      font-size: 1.125rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: 1.125rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+    }
+
+    input {
+      font-size: 1.125rem;
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: 16px;
+}
+
+@media (min-width: 640px) {
+  html {
+    font-size: var(--font-size);
+  }
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 20px;
+  }
+}
+
+/* Walbaum Display for headings and branding */
+.font-display {
+  font-family: 'Walbaum Display', 'Libre Baskerville', 'Playfair Display', 'Georgia', serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.font-brand {
+  font-family: 'Walbaum Display', 'Libre Baskerville', 'Playfair Display', 'Georgia', serif;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+/* Fallback using Libre Baskerville and Playfair Display as similar elegant serifs */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Water-like flowing gradient animations with organic wave motion */
+@keyframes flowingGradient1 {
+  0% {
+    background-position: 0% 50%, 100% 50%;
+    transform: rotate(0deg) scale(1) skew(0deg, 0deg);
+  }
+  8.33% {
+    background-position: 12% 35%, 88% 65%;
+    transform: rotate(1.2deg) scale(1.015) skew(0.5deg, -0.2deg);
+  }
+  16.67% {
+    background-position: 25% 25%, 75% 75%;
+    transform: rotate(0.8deg) scale(1.025) skew(-0.3deg, 0.4deg);
+  }
+  25% {
+    background-position: 38% 15%, 62% 85%;
+    transform: rotate(-0.5deg) scale(0.995) skew(0.8deg, -0.1deg);
+  }
+  33.33% {
+    background-position: 52% 8%, 48% 92%;
+    transform: rotate(-1.8deg) scale(0.985) skew(-0.6deg, 0.7deg);
+  }
+  41.67% {
+    background-position: 67% 12%, 33% 88%;
+    transform: rotate(-1.2deg) scale(1.008) skew(0.4deg, -0.5deg);
+  }
+  50% {
+    background-position: 82% 25%, 18% 75%;
+    transform: rotate(0.3deg) scale(1.018) skew(-0.2deg, 0.3deg);
+  }
+  58.33% {
+    background-position: 95% 42%, 5% 58%;
+    transform: rotate(1.5deg) scale(1.005) skew(0.7deg, -0.4deg);
+  }
+  66.67% {
+    background-position: 88% 65%, 12% 35%;
+    transform: rotate(0.9deg) scale(0.992) skew(-0.5deg, 0.6deg);
+  }
+  75% {
+    background-position: 75% 82%, 25% 18%;
+    transform: rotate(-0.7deg) scale(1.012) skew(0.3deg, -0.2deg);
+  }
+  83.33% {
+    background-position: 58% 90%, 42% 10%;
+    transform: rotate(-1.4deg) scale(1.002) skew(-0.4deg, 0.5deg);
+  }
+  91.67% {
+    background-position: 35% 85%, 65% 15%;
+    transform: rotate(-0.6deg) scale(0.998) skew(0.6deg, -0.3deg);
+  }
+  100% {
+    background-position: 0% 50%, 100% 50%;
+    transform: rotate(0deg) scale(1) skew(0deg, 0deg);
+  }
+}
+
+@keyframes flowingGradient2 {
+  0% {
+    background-position: 0% 0%, 100% 100%;
+    transform: rotate(0deg) scale(1) translateX(0px) translateY(0px) skew(0deg, 0deg);
+  }
+  10% {
+    background-position: 15% 8%, 85% 92%;
+    transform: rotate(-0.8deg) scale(1.012) translateX(3px) translateY(-2px) skew(0.4deg, -0.2deg);
+  }
+  20% {
+    background-position: 32% 18%, 68% 82%;
+    transform: rotate(-1.5deg) scale(1.008) translateX(7px) translateY(1px) skew(-0.3deg, 0.5deg);
+  }
+  30% {
+    background-position: 48% 32%, 52% 68%;
+    transform: rotate(-0.9deg) scale(0.995) translateX(4px) translateY(-3px) skew(0.7deg, -0.1deg);
+  }
+  40% {
+    background-position: 62% 48%, 38% 52%;
+    transform: rotate(0.6deg) scale(0.988) translateX(-2px) translateY(2px) skew(-0.5deg, 0.6deg);
+  }
+  50% {
+    background-position: 75% 65%, 25% 35%;
+    transform: rotate(1.8deg) scale(1.015) translateX(-5px) translateY(-1px) skew(0.2deg, -0.4deg);
+  }
+  60% {
+    background-position: 88% 78%, 12% 22%;
+    transform: rotate(1.2deg) scale(1.022) translateX(-3px) translateY(4px) skew(-0.6deg, 0.3deg);
+  }
+  70% {
+    background-position: 95% 88%, 5% 12%;
+    transform: rotate(-0.4deg) scale(1.005) translateX(1px) translateY(-2px) skew(0.5deg, -0.7deg);
+  }
+  80% {
+    background-position: 82% 92%, 18% 8%;
+    transform: rotate(-1.6deg) scale(0.992) translateX(6px) translateY(3px) skew(-0.2deg, 0.4deg);
+  }
+  90% {
+    background-position: 58% 85%, 42% 15%;
+    transform: rotate(-1.1deg) scale(1.001) translateX(2px) translateY(-4px) skew(0.8deg, -0.3deg);
+  }
+  100% {
+    background-position: 0% 0%, 100% 100%;
+    transform: rotate(0deg) scale(1) translateX(0px) translateY(0px) skew(0deg, 0deg);
+  }
+}
+
+@keyframes flowingGradient3 {
+  0% {
+    background-position: 0% 20%, 100% 80%, 50% 0%;
+    transform: rotate(0deg) scale(1) translateX(0px) translateY(0px) skew(0deg, 0deg);
+  }
+  7.14% {
+    background-position: 8% 28%, 92% 72%, 42% 8%;
+    transform: rotate(0.6deg) scale(1.005) translateX(-1px) translateY(2px) skew(0.2deg, -0.1deg);
+  }
+  14.29% {
+    background-position: 18% 38%, 82% 62%, 35% 18%;
+    transform: rotate(1.1deg) scale(1.012) translateX(-3px) translateY(-1px) skew(-0.4deg, 0.3deg);
+  }
+  21.43% {
+    background-position: 30% 50%, 70% 50%, 28% 30%;
+    transform: rotate(0.8deg) scale(0.997) translateX(2px) translateY(3px) skew(0.6deg, -0.2deg);
+  }
+  28.57% {
+    background-position: 44% 62%, 56% 38%, 22% 44%;
+    transform: rotate(-0.3deg) scale(0.990) translateX(4px) translateY(-2px) skew(-0.3deg, 0.5deg);
+  }
+  35.71% {
+    background-position: 58% 72%, 42% 28%, 18% 58%;
+    transform: rotate(-1.2deg) scale(1.008) translateX(1px) translateY(4px) skew(0.7deg, -0.4deg);
+  }
+  42.86% {
+    background-position: 72% 80%, 28% 20%, 15% 72%;
+    transform: rotate(-1.7deg) scale(1.018) translateX(-2px) translateY(1px) skew(-0.5deg, 0.6deg);
+  }
+  50% {
+    background-position: 85% 85%, 15% 15%, 14% 85%;
+    transform: rotate(-0.9deg) scale(1.003) translateX(-4px) translateY(-3px) skew(0.4deg, -0.7deg);
+  }
+  57.14% {
+    background-position: 92% 78%, 8% 22%, 16% 92%;
+    transform: rotate(0.5deg) scale(0.985) translateX(-1px) translateY(2px) skew(-0.6deg, 0.2deg);
+  }
+  64.29% {
+    background-position: 88% 65%, 12% 35%, 22% 88%;
+    transform: rotate(1.4deg) scale(1.015) translateX(3px) translateY(-1px) skew(0.3deg, -0.5deg);
+  }
+  71.43% {
+    background-position: 75% 48%, 25% 52%, 32% 75%;
+    transform: rotate(1.8deg) scale(1.009) translateX(-3px) translateY(4px) skew(-0.2deg, 0.4deg);
+  }
+  78.57% {
+    background-position: 58% 32%, 42% 68%, 45% 58%;
+    transform: rotate(0.7deg) scale(0.995) translateX(2px) translateY(-2px) skew(0.8deg, -0.3deg);
+  }
+  85.71% {
+    background-position: 40% 18%, 60% 82%, 58% 40%;
+    transform: rotate(-0.8deg) scale(1.007) translateX(1px) translateY(3px) skew(-0.4deg, 0.7deg);
+  }
+  92.86% {
+    background-position: 22% 12%, 78% 88%, 68% 22%;
+    transform: rotate(-1.3deg) scale(0.993) translateX(-2px) translateY(-1px) skew(0.5deg, -0.6deg);
+  }
+  100% {
+    background-position: 0% 20%, 100% 80%, 50% 0%;
+    transform: rotate(0deg) scale(1) translateX(0px) translateY(0px) skew(0deg, 0deg);
+  }
+}
+
+/* High-quality floating light animations with organic motion */
+@keyframes float1 {
+  0% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.8;
+  }
+  12.5% {
+    transform: translateX(15px) translateY(-20px) scale(1.05) rotate(1deg);
+    opacity: 0.85;
+  }
+  25% {
+    transform: translateX(25px) translateY(-35px) scale(1.12) rotate(-0.5deg);
+    opacity: 0.9;
+  }
+  37.5% {
+    transform: translateX(10px) translateY(-45px) scale(1.08) rotate(1.5deg);
+    opacity: 0.88;
+  }
+  50% {
+    transform: translateX(-8px) translateY(-25px) scale(0.92) rotate(-1deg);
+    opacity: 0.82;
+  }
+  62.5% {
+    transform: translateX(-5px) translateY(-5px) scale(0.96) rotate(0.8deg);
+    opacity: 0.86;
+  }
+  75% {
+    transform: translateX(28px) translateY(8px) scale(1.06) rotate(-1.2deg);
+    opacity: 0.9;
+  }
+  87.5% {
+    transform: translateX(18px) translateY(15px) scale(1.02) rotate(0.5deg);
+    opacity: 0.84;
+  }
+  100% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.8;
+  }
+}
+
+@keyframes float2 {
+  0% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.75;
+  }
+  16.67% {
+    transform: translateX(-18px) translateY(12px) scale(0.96) rotate(-1deg);
+    opacity: 0.8;
+  }
+  33.33% {
+    transform: translateX(-28px) translateY(25px) scale(0.93) rotate(1.5deg);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translateX(12px) translateY(35px) scale(1.15) rotate(-0.8deg);
+    opacity: 0.85;
+  }
+  66.67% {
+    transform: translateX(8px) translateY(20px) scale(1.08) rotate(1.2deg);
+    opacity: 0.82;
+  }
+  83.33% {
+    transform: translateX(-15px) translateY(-8px) scale(1.03) rotate(-0.5deg);
+    opacity: 0.79;
+  }
+  100% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.75;
+  }
+}
+
+@keyframes float3 {
+  0% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.7;
+  }
+  20% {
+    transform: translateX(8px) translateY(18px) scale(1.04) rotate(0.8deg);
+    opacity: 0.75;
+  }
+  40% {
+    transform: translateX(22px) translateY(32px) scale(1.12) rotate(-1.2deg);
+    opacity: 0.8;
+  }
+  60% {
+    transform: translateX(-12px) translateY(-8px) scale(0.88) rotate(1deg);
+    opacity: 0.72;
+  }
+  80% {
+    transform: translateX(-25px) translateY(-20px) scale(0.94) rotate(-0.6deg);
+    opacity: 0.76;
+  }
+  100% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.7;
+  }
+}
+
+@keyframes float4 {
+  0% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.72;
+  }
+  25% {
+    transform: translateX(-22px) translateY(-15px) scale(1.04) rotate(-1.5deg);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translateX(-35px) translateY(-25px) scale(1.08) rotate(1deg);
+    opacity: 0.82;
+  }
+  75% {
+    transform: translateX(18px) translateY(30px) scale(0.94) rotate(-0.8deg);
+    opacity: 0.76;
+  }
+  100% {
+    transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+    opacity: 0.72;
+  }
+}
+
+/* Grid shift animation */
+@keyframes gridShift {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  100% {
+    transform: translateX(50px) translateY(50px);
+  }
+}
+
+/* High-quality ripple animations with realistic wave propagation */
+@keyframes ripple {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+    filter: blur(0px);
+  }
+  15% {
+    transform: scale(1.1);
+    opacity: 0.8;
+    filter: blur(0.5px);
+  }
+  30% {
+    transform: scale(1.4);
+    opacity: 0.6;
+    filter: blur(1px);
+  }
+  50% {
+    transform: scale(1.8);
+    opacity: 0.4;
+    filter: blur(1.5px);
+  }
+  70% {
+    transform: scale(2.2);
+    opacity: 0.2;
+    filter: blur(2px);
+  }
+  85% {
+    transform: scale(2.4);
+    opacity: 0.1;
+    filter: blur(2.5px);
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+    filter: blur(3px);
+  }
+}
+
+@keyframes ripple-delayed {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.7;
+    filter: blur(0px);
+  }
+  12% {
+    transform: scale(0.9);
+    opacity: 0.65;
+    filter: blur(0.3px);
+  }
+  25% {
+    transform: scale(1.3);
+    opacity: 0.55;
+    filter: blur(0.8px);
+  }
+  40% {
+    transform: scale(1.8);
+    opacity: 0.4;
+    filter: blur(1.2px);
+  }
+  60% {
+    transform: scale(2.4);
+    opacity: 0.25;
+    filter: blur(1.8px);
+  }
+  80% {
+    transform: scale(2.8);
+    opacity: 0.1;
+    filter: blur(2.5px);
+  }
+  100% {
+    transform: scale(3.2);
+    opacity: 0;
+    filter: blur(3.5px);
+  }
+}
+
+@keyframes ripple-slow {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.5;
+    filter: blur(0px);
+  }
+  10% {
+    transform: scale(0.7);
+    opacity: 0.48;
+    filter: blur(0.2px);
+  }
+  20% {
+    transform: scale(1.0);
+    opacity: 0.42;
+    filter: blur(0.5px);
+  }
+  35% {
+    transform: scale(1.5);
+    opacity: 0.35;
+    filter: blur(1px);
+  }
+  50% {
+    transform: scale(2.2);
+    opacity: 0.25;
+    filter: blur(1.8px);
+  }
+  70% {
+    transform: scale(3.0);
+    opacity: 0.15;
+    filter: blur(2.8px);
+  }
+  85% {
+    transform: scale(3.4);
+    opacity: 0.08;
+    filter: blur(3.5px);
+  }
+  100% {
+    transform: scale(3.8);
+    opacity: 0;
+    filter: blur(4px);
+  }
+}
+
+@keyframes ripple-ultra {
+  0% {
+    transform: scale(0.3);
+    opacity: 0.3;
+    filter: blur(0px);
+  }
+  8% {
+    transform: scale(0.6);
+    opacity: 0.28;
+    filter: blur(0.1px);
+  }
+  16% {
+    transform: scale(1.0);
+    opacity: 0.24;
+    filter: blur(0.3px);
+  }
+  25% {
+    transform: scale(1.6);
+    opacity: 0.18;
+    filter: blur(0.8px);
+  }
+  40% {
+    transform: scale(2.5);
+    opacity: 0.12;
+    filter: blur(1.5px);
+  }
+  60% {
+    transform: scale(3.6);
+    opacity: 0.06;
+    filter: blur(2.5px);
+  }
+  80% {
+    transform: scale(4.2);
+    opacity: 0.03;
+    filter: blur(3.5px);
+  }
+  100% {
+    transform: scale(4.8);
+    opacity: 0;
+    filter: blur(4.5px);
+  }
+}
+
+/* Flowing ray of light animations */
+@keyframes lightRayFlow {
+  0% {
+    background-position: -100% -100%, -120% -120%, -80% -80%;
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    background-position: 0% 0%, -20% -20%, 20% 20%;
+    transform: rotate(0.5deg) scale(1.02);
+  }
+  50% {
+    background-position: 100% 100%, 80% 80%, 120% 120%;
+    transform: rotate(-0.3deg) scale(0.98);
+  }
+  75% {
+    background-position: 200% 200%, 180% 180%, 220% 220%;
+    transform: rotate(0.8deg) scale(1.01);
+  }
+  100% {
+    background-position: 300% 300%, 280% 280%, 320% 320%;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@keyframes lightRayFlow2 {
+  0% {
+    background-position: 200% 200%, 220% 220%;
+    transform: rotate(0deg) scale(1) skew(0deg);
+  }
+  20% {
+    background-position: 150% 150%, 170% 170%;
+    transform: rotate(-0.3deg) scale(1.01) skew(0.2deg);
+  }
+  40% {
+    background-position: 50% 50%, 70% 70%;
+    transform: rotate(0.6deg) scale(0.99) skew(-0.1deg);
+  }
+  60% {
+    background-position: -50% -50%, -30% -30%;
+    transform: rotate(-0.4deg) scale(1.015) skew(0.3deg);
+  }
+  80% {
+    background-position: -150% -150%, -130% -130%;
+    transform: rotate(0.2deg) scale(0.995) skew(-0.2deg);
+  }
+  100% {
+    background-position: -250% -250%, -230% -230%;
+    transform: rotate(0deg) scale(1) skew(0deg);
+  }
+}
+
+/* Fade in animation for success messages */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out;
+}
+
+/* High-quality ripple effect classes with multiple layers */
+.ripple-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-container::before,
+.ripple-container::after {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  border-radius: 50%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+/* Additional ripple layers for enhanced depth */
+.ripple-container::before {
+  animation: ripple 5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.ripple-container::after {
+  animation: ripple-delayed 7s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite 2.5s;
+}
+
+/* Enhanced Orange Ripples */
+.ripple-orange::before {
+  background: 
+    radial-gradient(circle at 30% 40%, rgba(249, 115, 22, 0.4) 0%, rgba(249, 115, 22, 0.2) 25%, rgba(249, 115, 22, 0.1) 50%, transparent 70%),
+    radial-gradient(circle at 70% 60%, rgba(251, 146, 60, 0.3) 0%, rgba(251, 146, 60, 0.15) 40%, transparent 65%);
+  animation: ripple 4.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.ripple-orange::after {
+  background: 
+    radial-gradient(circle at 60% 30%, rgba(249, 115, 22, 0.25) 0%, rgba(249, 115, 22, 0.12) 35%, rgba(249, 115, 22, 0.06) 55%, transparent 75%),
+    radial-gradient(circle at 40% 70%, rgba(254, 215, 170, 0.2) 0%, rgba(254, 215, 170, 0.08) 45%, transparent 70%);
+  animation: ripple-slow 8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite 1.8s;
+}
+
+/* Enhanced Purple Ripples */
+.ripple-purple::before {
+  background: 
+    radial-gradient(circle at 35% 45%, rgba(147, 51, 234, 0.4) 0%, rgba(147, 51, 234, 0.2) 28%, rgba(147, 51, 234, 0.08) 52%, transparent 72%),
+    radial-gradient(circle at 65% 55%, rgba(167, 87, 255, 0.3) 0%, rgba(167, 87, 255, 0.12) 42%, transparent 68%);
+  animation: ripple-delayed 6s cubic-bezier(0.4, 0, 0.2, 1) infinite 0.5s;
+}
+
+.ripple-purple::after {
+  background: 
+    radial-gradient(circle at 55% 35%, rgba(147, 51, 234, 0.28) 0%, rgba(147, 51, 234, 0.14) 38%, rgba(147, 51, 234, 0.05) 58%, transparent 78%),
+    radial-gradient(circle at 45% 65%, rgba(187, 125, 255, 0.22) 0%, rgba(187, 125, 255, 0.08) 48%, transparent 73%);
+  animation: ripple-ultra 9s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite 3.2s;
+}
+
+/* Enhanced Red Ripples */
+.ripple-red::before {
+  background: 
+    radial-gradient(circle at 40% 35%, rgba(239, 68, 68, 0.35) 0%, rgba(239, 68, 68, 0.18) 30%, rgba(239, 68, 68, 0.08) 55%, transparent 75%),
+    radial-gradient(circle at 60% 65%, rgba(248, 113, 113, 0.25) 0%, rgba(248, 113, 113, 0.1) 45%, transparent 70%);
+  animation: ripple 5.2s cubic-bezier(0.4, 0, 0.2, 1) infinite 1.2s;
+}
+
+.ripple-red::after {
+  background: 
+    radial-gradient(circle at 50% 50%, rgba(239, 68, 68, 0.22) 0%, rgba(239, 68, 68, 0.11) 32%, rgba(239, 68, 68, 0.04) 56%, transparent 78%),
+    radial-gradient(circle at 30% 70%, rgba(254, 202, 202, 0.18) 0%, rgba(254, 202, 202, 0.06) 44%, transparent 69%);
+  animation: ripple-slow 7.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite 2.8s;
+}
+
+/* Enhanced Pink Ripples */
+.ripple-pink::before {
+  background: 
+    radial-gradient(circle at 45% 40%, rgba(236, 72, 153, 0.32) 0%, rgba(236, 72, 153, 0.16) 32%, rgba(236, 72, 153, 0.06) 56%, transparent 76%),
+    radial-gradient(circle at 55% 60%, rgba(251, 113, 133, 0.24) 0%, rgba(251, 113, 133, 0.09) 46%, transparent 71%);
+  animation: ripple-delayed 5.8s cubic-bezier(0.4, 0, 0.2, 1) infinite 0.8s;
+}
+
+.ripple-pink::after {
+  background: 
+    radial-gradient(circle at 35% 55%, rgba(236, 72, 153, 0.24) 0%, rgba(236, 72, 153, 0.12) 34%, rgba(236, 72, 153, 0.04) 58%, transparent 79%),
+    radial-gradient(circle at 65% 45%, rgba(255, 182, 193, 0.18) 0%, rgba(255, 182, 193, 0.06) 48%, transparent 74%);
+  animation: ripple-ultra 8.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite 2.1s;
+}
+
+/* Pixel art rendering for logos */
+.pixelated {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
